@@ -53,7 +53,7 @@ Implemented GitOps deployment workflows on Amazon EKS using Infrastructure as Co
 
 ## Connect With Me
 
-LinkedIn: [Your LinkedIn URL]
+LinkedIn: [https://www.linkedin.com/in/temesgen-meri/]
 
 <!--
 **tmeri26/tmeri26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
