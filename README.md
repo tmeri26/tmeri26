@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Temesgen 👋
 
 Cloud & DevOps Engineer passionate about Infrastructure as Code, Cloud Automation, Kubernetes, and CI/CD.
