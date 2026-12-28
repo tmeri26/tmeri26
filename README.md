@@ -124,7 +124,7 @@ More code: [all repositories](https://github.com/tmeri26?tab=repositories)
 ### 🙌 DevOps Team Member (volunteer) · The Peoples Church
 *May 2023 – Apr 2024*
 
-- ** Worked on securing a website used by 4,000+ subscribers** with Let's Encrypt SSL/TLS certificates that configured and renewed
+- **Worked on securing a website used by 4,000+ subscribers** with Let's Encrypt SSL/TLS certificates that configured and renewed
 - **Ran a volunteer DevOps team** from a Trello board, with runbooks for updates, certificate upkeep and handoffs
 
 ## 🛠️ Skills and tools
