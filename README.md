@@ -144,7 +144,7 @@ I write step-by-step guides on [Medium](https://medium.com/@teme_24) covering Te
 - **Microsoft Certified: Azure Fundamentals**, Microsoft
 - **Postgraduate Certificate, Cloud Computing**, George Brown Polytechnic, Toronto, 2026
 - **DevOps Engineer Bootcamp**, Level Up in Tech, 2022 – 2023
-- **Master's, Computer Management**, University of Pune
+- **Bachelor's Degree, Computer Management**, University of Pune (WES evaluated in Toronto, ON. Canada)
 
 ## 🤝 Let's connect
 
