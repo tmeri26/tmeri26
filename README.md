@@ -6,10 +6,7 @@ Cloud & DevOps Engineer passionate about Infrastructure as Code, Cloud Automatio
 ## Certifications
 
 * AWS Certified Cloud Practitioner
-* AWS Certified Developer Associate
 * Microsoft Azure Fundamentals (AZ-900)
-* Cisco CCNA
-* Cisco CCNP
 
 ## Technical Skills
 
